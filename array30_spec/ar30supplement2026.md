@@ -4,7 +4,7 @@
 
 自從廖明德先生發明行列輸入法 30 鍵版（以下簡稱「行列30」）初始，即實施無償授權的路線，為了便於各家輸入法軟體作者植入行列30，廖先生特親撰規格書 ar30portingSpec.txt，並於 1996 年首次釋出，後續配合行列輸入法支援 Unicode CJK 字集擴碼再歷經數次修正，最近一次釋出規格書在 2017 年。在此之後的行列30 雖然持續擴充支援字集，但在行列30 在基本功能規格方面並未變動，直到行列30 v2023 版碼表對於 `w` (2^) 符號表首次進行擴充，而後在 v2026 版引進 `hg` (6- 5-) 第二符號表。
 
-這份文件的目的，在於說明行列30 輸入法 [2017 年版 ar30portingSpec.txt](https://github.com/gontera/array30/blob/master/array30_spec/ar30SpecialCodes.txt) 之後的規格變更，提供各家輸入法軟體作者在植入或更新輸入法軟體時有所依循。
+這份文件的目的，在於說明行列30 輸入法 [2017 年版 ar30portingSpec.txt](https://github.com/gontera/array30/blob/master/array30_spec/ar30portingSpec.txt) 之後的規格變更，提供各家輸入法軟體作者在植入或更新輸入法軟體時有所依循。
 
 ## 行列30 v2023/v2026 新增功能規格的說明
 
