@@ -6,6 +6,10 @@
 
 這裡儲存了給 [LIME](https://lime-ime.github.io/limeime/)、[OkidoKey](https://creativecrap.com/app/okidokey.html)、[OpenVanilla](https://openvanilla.org/)、[唯音 (vChewing)](https://vchewing.github.io/) 和 [gcin](https://hyperrate.com/dir.php?eid=67) 使用的最新版行列輸入法鍵碼表，係提供移植至其他輸入法軟體的程式設計師，或給對於研究 .cin 輸入法表格有興趣的朋友們參考。其中 LIME、OkidoKey 及 OpenVanilla 均已內建本站提供的新版本行列輸入法，原則上您**無需**重複安裝（除非您想搶鮮享受新版鍵碼表的功能）；此外，gcin 內含的行列輸入法鍵碼表版本過舊，以及唯音 (vChewing) 未內含行列輸入法，皆建議搭配本站提供的新版行列輸入法表格匯入使用。
 
+有關行列輸入法的版本介紹、版權聲明，以及如何套用最新版行列輸入法表格的教學文件，請參閱[本站 wiki 專區](https://github.com/gontera/array30/wiki)。
+
+如果您正打算開發行列輸入法軟體，強烈建議您參閱本站的行列輸入法[移植規格書](https://github.com/gontera/array30/tree/master/array30_spec)，這一份由行列輸入法發明人廖明德先生親撰的參考文件，詳細定義了行列輸入法組字時應具備的處理行為，應可協助您開發出合規的行列輸入法軟體。
+
 ## 行列輸入法標準版、大字集版
 
 目前行列輸入法最新的 v2026-1.1 版相容於 Unicode 18.0，支援 Unicode 中日韓統一表意文字 (CJK Unified Ideographs) 至延伸 J 區 (CJK Ext-J)，鍵碼表依據依據收錄字集範圍，區分為標準版 (regular) 及大字集版 (big) 共 2 個版本：
@@ -19,7 +23,7 @@
 
 我已盡可能蒐錄各種支援行列的輸入法軟體，並將下載連結彙整於[行列輸入法軟體下載連結總整理](https://github.com/gontera/array30/wiki/%E8%A1%8C%E5%88%97%E8%BC%B8%E5%85%A5%E6%B3%95%E8%BB%9F%E9%AB%94%E4%B8%8B%E8%BC%89%E9%80%A3%E7%B5%90%E7%B8%BD%E6%95%B4%E7%90%86)一文。其中一部分輸入法軟體已內建行列輸入法（亦即，一旦安裝完成即可使用行列輸入法），但另有一部分輸入法軟體尚未內建行列輸入法，須另行載入本站提供的鍵碼表才可使用。
 
-本站提供專搭多種輸入法軟體使用的行列輸入法鍵碼表，包括個人電腦（Windows、macOS 及 Linux）及行動裝置（Android、iOS/iPadOS），有關說明詳參[本站 wiki](https://github.com/gontera/array30/wiki)。
+本站提供專搭多種輸入法軟體使用的行列輸入法鍵碼表，包括個人電腦（Windows、macOS 及 Linux）及行動裝置（Android、iOS/iPadOS），有關說明詳參[本站 wiki 專區](https://github.com/gontera/array30/wiki)。
 
 ## 版本 v2026-1.1/1.11 釋出說明
 
