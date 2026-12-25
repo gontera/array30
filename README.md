@@ -6,13 +6,13 @@
 
 這裡儲存了給 [LIME](https://lime-ime.github.io/limeime/)、[OkidoKey](https://creativecrap.com/app/okidokey.html)、[OpenVanilla](https://openvanilla.org/)、[唯音 (vChewing)](https://vchewing.github.io/) 和 [gcin](https://hyperrate.com/dir.php?eid=67) 使用的最新版行列輸入法鍵碼表，係提供移植至其他輸入法軟體的程式設計師，或給對於研究 .cin 輸入法表格有興趣的朋友們參考。其中 LIME、OkidoKey 及 OpenVanilla 均已內建本站提供的新版本行列輸入法，原則上您**無需**重複安裝（除非您想搶鮮享受新版鍵碼表的功能）；此外，gcin 內含的行列輸入法鍵碼表版本過舊，以及唯音 (vChewing) 未內含行列輸入法，皆建議搭配本站提供的新版行列輸入法表格匯入使用。
 
-有關行列輸入法的版本介紹、版權聲明，以及如何套用最新版行列輸入法表格的教學文件，請參閱[本站 wiki 專區](https://github.com/gontera/array30/wiki)。
+有關行列輸入法的各種形式介紹、版權聲明，以及如何套用最新版本行列輸入法表格的教學文件，請參閱[本站 wiki 專區](https://github.com/gontera/array30/wiki)。
 
 如果您正打算開發行列輸入法軟體，強烈建議您參閱本站的行列輸入法[移植規格書](https://github.com/gontera/array30/tree/master/array30_spec)，這一份由行列輸入法發明人廖明德先生親撰的參考文件，詳細定義了行列輸入法組字時應具備的處理行為，應可協助您開發出合規的行列輸入法軟體。
 
 ## 行列輸入法標準版、大字集版
 
-目前行列輸入法最新的 v2026-1.1 版相容於 Unicode 18.0，支援 Unicode 中日韓統一表意文字 (CJK Unified Ideographs) 至延伸 J 區 (CJK Ext-J)，鍵碼表依據依據收錄字集範圍，區分為標準版 (regular) 及大字集版 (big) 共 2 個版本：
+目前行列輸入法最新的 v2026-1.1 版本相容於 Unicode 18.0，支援 Unicode 中日韓統一表意文字 (CJK Unified Ideographs) 至延伸 J 區 (CJK Ext-J)，鍵碼表依據依據收錄字集範圍，區分為標準版 (regular) 及大字集版 (big) 共 2 個版本：
 
 * 標準版 (regular)：收錄字集範圍為中日韓統一表意文字 (CJK Unified Ideograph) 以及延伸 A 區 (CJK Ext-A) 字集、Unicode 內碼為 **4 位數** 16 進位之中日韓漢字，其位於 Plane 0（又稱為基本多文種字面，Basic Multilingual Plane）之範圍；例如「行」字，其 Unicode 內碼為 U+884C。如果您打算在**Android 或 iOS/iPadOS 行動裝置**使用行列輸入法，推薦選擇此版本。
 * 大字集版 (big)：大字集版除了蒐錄標準版的內容外，亦**完整收錄** Unicode 內碼為 **5 位數** 16 進位之 CJK Ext-B/C/D/E/F/G/H/I/J 字集，其位於 Plane 2 及 Plane 3 範圍；例如「𨑨」字，其 Unicode 內碼為 U+28468。如果您打算在**Windows、macOS、Linux 等桌面作業系統**使用行列輸入法，推薦選擇此版本。目前微軟 Windows 11 24H2 內含的細明體 7.10 版已支援至 CJK Ext-I，因為尚未包含到 Ext-J，故您可能需要變更輸入法軟體的顯示字型（如：[Jigmo 系列字型](https://kamichikoichi.github.io/jigmo/)），使候選字清單得以顯示正確的字。
